@@ -10,7 +10,9 @@ A Zed editor theme. Single bundle at `themes/zen.json` containing Zen Dark and Z
 
 **Accent.** Teal. Primary is `#14b8a6` (T500). Functions and types use T400 (`#2dd4bf`) in dark mode and T600 (`#0d9488`) in light mode.
 
-**State colours.** Tailwind 600 variants in light mode (red, green, blue, amber). Tailwind 400 variants in dark mode. Used for `error`, `success`, `info`, `warning` / `hint`, and version-control highlights.
+**State colours.** `info` and `warning` keep Tailwind blue/amber (400 dark / 600 light) — transient overlays where attention is the point. `success` and `error` share the muted version-control palette (Zed reuses them for Git-panel `+N / -N`), so they read as steady status rather than alarm. `hint` is neutral N500 gray (`#737373`) — it backs the inline blame strip and shouldn't compete with code.
+
+**Version-control colours.** Desaturated zen-tone variants. Sage green for added/created/success (dark `#86b294`, light `#4a7259`); warm taupe for modified (dark `#b8a585`, light `#7e6c54`); muted clay for deleted/conflict/error (dark `#b28686`, light `#724a4a`).
 
 **Symmetrical mapping.** Light and dark mirror across the scale: N50↔N950, N100↔N900, N200↔N800, N300↔N700, N400↔N600, N500 unchanged. Editor backgrounds at N50 / N950, panels at N100 / N900, frame at N200 / N800.
 
